@@ -109,12 +109,16 @@ footer a:hover{color:var(--ink)}
 <div class="ci"><h4>Response time</h4><span>Within 24 business hours</span></div>
 </div>
 <div class="form">
-<form id="cf">
-<label for="n">Your name</label><input id="n" type="text" placeholder="John Doe" autocomplete="name" required>
-<label for="e">Email address</label><input id="e" type="email" placeholder="name@company.com" autocomplete="email" required>
-<label for="m">Message</label><textarea id="m" rows="6" placeholder="How can MH Synthevia help your business?" required></textarea>
-<button class="btn" type="submit">Send message</button>
-<p id="note" hidden>Your email app should open with the message ready to send. If it doesn't, write to info@mhsynthevia.com.</p>
+<form id="cf" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="a150ab59-7c6b-47c9-bf38-f6d42b85eeb8">
+<input type="hidden" name="subject" value="New enquiry from the MH Synthevia website">
+<input type="hidden" name="from_name" value="MH Synthevia Website">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+<label for="n">Your name</label><input id="n" name="name" type="text" placeholder="John Doe" autocomplete="name" required>
+<label for="e">Email address</label><input id="e" name="email" type="email" placeholder="name@company.com" autocomplete="email" required>
+<label for="m">Message</label><textarea id="m" name="message" rows="6" placeholder="How can MH Synthevia help your business?" required></textarea>
+<button class="btn" id="send" type="submit">Send message</button>
+<p id="note" role="status" aria-live="polite" hidden></p>
 </form>
 </div>
 </div>
@@ -134,12 +138,17 @@ footer a:hover{color:var(--ink)}
 const mb=document.getElementById('menu'),ml=document.getElementById('links');
 mb.addEventListener('click',()=>{const o=ml.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
 ml.addEventListener('click',e=>{if(e.target.closest('a')&&ml.classList.contains('open')){ml.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menu'}});
-document.getElementById('cf').addEventListener('submit',e=>{
+const f=document.getElementById('cf'),note=document.getElementById('note'),btn=document.getElementById('send');
+f.addEventListener('submit',async e=>{
  e.preventDefault();
- const n=document.getElementById('n').value.trim(),m=document.getElementById('m').value.trim(),t=document.getElementById('e').value.trim();
- const body='Name: '+n+'\nEmail: '+t+'\n\n'+m;
- location.href='mailto:info@mhsynthevia.com?subject='+encodeURIComponent('Website enquiry from '+n)+'&body='+encodeURIComponent(body);
- document.getElementById('note').hidden=false;
+ btn.disabled=true;btn.textContent='Sending...';note.hidden=true;
+ try{
+  const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+  const j=await r.json();
+  if(r.ok&&j.success){f.reset();note.textContent='Thank you. Your message has been sent and we will reply within 24 business hours.'}
+  else{throw new Error(j.message||'failed')}
+ }catch(err){note.textContent='Sorry, the message could not be sent. Please email us at info@mhsynthevia.com.'}
+ note.hidden=false;btn.disabled=false;btn.textContent='Send message';
 });
 </script>
 </body>
