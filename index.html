@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MH Synthevia | Software, Cloud & Cybersecurity Solutions</title>
+<meta name="description" content="MH Synthevia builds custom software, moves businesses to the cloud and protects their systems. Talk to our team about your project.">
+<link rel="canonical" href="https://www.mhsynthevia.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--ink:#0b1f3a;--muted:#51627a;--line:#d8e0ec;--accent:#1f5fff;--accent-ink:#fff;--glow:#7fd6c2;--r:18px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}}
+:root[data-theme="dark"]{--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font:700 1.15rem "Bricolage Grotesque",sans-serif;display:flex;align-items:center;gap:10px}
+.mark{height:46px;min-width:46px;width:auto;max-width:130px;object-fit:contain;display:block;border-radius:8px}
+.links{display:flex;gap:26px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:500;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dd{position:relative}.sub{display:none;position:absolute;top:100%;left:-16px;min-width:260px;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}.dd:hover .sub,.dd:focus-within .sub{display:flex}.sub a{padding:9px 12px;border-radius:8px;color:var(--ink)}.sub a:hover{background:var(--bg);color:var(--ink)}.sub small{display:block;color:var(--muted);font-size:.85rem}.menu{display:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:500 .95rem "DM Sans",sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer}.mob{display:none}
+@media(max-width:760px){.menu{display:inline-block}nav>.btn{display:none}.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;padding:18px 22px 24px;gap:14px;max-height:calc(100vh - 68px);overflow-y:auto}.links.open{display:flex}.sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:6px 0 0 12px;min-width:0}.mob{display:inline-block;text-align:center}}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:34ch;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 30px 60px -30px rgba(15,50,120,.35)}
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:16px;padding:4px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--muted);font:500 .95rem "DM Sans",sans-serif;padding:11px 8px;border-radius:12px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.pane{padding:22px 16px 14px;min-height:210px}
+.pane h3{font-size:1.5rem;margin-bottom:10px}
+.pane p{margin:0 0 14px;color:var(--muted);font-size:1rem}
+.pane ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pane li{padding-left:22px;position:relative}
+.pane li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:50%;background:var(--glow)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:48px}}
+section{padding:72px 0}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:34px;max-width:20ch}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.services a{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0;transition:background .2s}
+.services a:hover{background:var(--bg)}
+.services h3{font-size:1.25rem;margin-bottom:6px}
+.services span{color:var(--muted);font-size:.97rem}
+.industries{display:flex;flex-wrap:wrap;gap:12px}
+.industries div{flex:1 1 300px;padding:22px 24px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 var(--r) var(--r) 0}
+.industries h3{font-size:1.15rem;margin-bottom:4px}
+.industries p{margin:0;color:var(--muted);font-size:.98rem}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.posts a{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:190px}
+.posts h3{font-size:1.3rem}
+.posts em{font-style:normal;color:var(--accent);font-weight:500}
+.band{background:var(--ink);color:var(--bg);border-radius:28px;padding:64px 32px;text-align:center}
+.band h2{margin:0 auto 26px;max-width:16ch}
+.band .btn{background:var(--glow);color:#06231d}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:48px 0 32px;color:var(--muted);font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;color:var(--ink);font:700 1rem "Bricolage Grotesque",sans-serif}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a:hover{color:var(--ink)}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="index.html"><img class="mark" src="logo.png" alt="" width="34" height="34" onerror="this.style.background='linear-gradient(135deg,#1f5fff,#7fd6c2)'">MH Synthevia</a>
+<div class="links" id="links">
+<div class="dd"><a href="services.html">Services</a><div class="sub"><a href="services.html">Custom software<small>Web and mobile apps</small></a><a href="services.html">Cloud engineering<small>AWS, Azure, Google Cloud</small></a><a href="services.html">Cybersecurity<small>Monitoring and testing</small></a><a href="services.html">Data and AI<small>Analytics and machine learning</small></a><a href="services.html">E-commerce<small>Stores, payments, stock</small></a><a href="services.html">IT consulting<small>Strategy and review</small></a></div></div>
+<a href="about.html">About</a><a href="blog.html">Insights</a><a href="careers.html">Careers</a><a class="btn mob" href="contact.html">Talk to our team</a></div>
+<a class="btn" href="contact.html">Talk to our team</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero">
+<div>
+<h1>Technology that carries your business forward.</h1>
+<p>We build software, run cloud platforms and secure the systems that modern companies depend on.</p>
+<div class="cta"><a class="btn" href="contact.html">Talk to our team</a><a class="btn ghost" href="services.html">Explore services</a></div>
+</div>
+<div class="panel">
+<div class="tabs" role="tablist" aria-label="How we help">
+<button role="tab" aria-selected="true" data-t="0">Build</button>
+<button role="tab" aria-selected="false" data-t="1">Move</button>
+<button role="tab" aria-selected="false" data-t="2">Protect</button>
+</div>
+<div class="pane" id="pane" role="tabpanel" aria-live="polite"></div>
+</div>
+</div>
+
+<section id="services">
+<h2>Everything your business runs on, in one team</h2>
+<div class="services">
+<a href="services.html"><h3>Custom software</h3><span>Web and mobile apps</span></a>
+<a href="services.html"><h3>Cloud engineering</h3><span>AWS, Azure, Google Cloud</span></a>
+<a href="services.html"><h3>Cybersecurity</h3><span>Monitoring and testing</span></a>
+<a href="services.html"><h3>Data and AI</h3><span>Analytics and machine learning</span></a>
+<a href="services.html"><h3>E-commerce</h3><span>Stores, payments, stock</span></a>
+<a href="services.html"><h3>IT consulting</h3><span>Strategy and review</span></a>
+</div>
+</section>
+
+<section>
+<h2>Built around your industry</h2>
+<div class="industries">
+<div><h3>Retail and e-commerce</h3><p>Storefronts, payments and stock in one flow.</p></div>
+<div><h3>Financial services</h3><p>Secure systems with clear audit trails.</p></div>
+<div><h3>Healthcare</h3><p>Safe handling of sensitive records.</p></div>
+<div><h3>Logistics</h3><p>Tracking and planning tools that scale.</p></div>
+<div><h3>Education</h3><p>Platforms for learning and administration.</p></div>
+<div><h3>Public sector</h3><p>Reliable services people can trust.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Latest insights</h2>
+<div class="posts">
+<a href="blog.html"><h3>How to plan a cloud migration without downtime</h3><em>Read article</em></a>
+<a href="blog.html"><h3>Five signs your system needs a security review</h3><em>Read article</em></a>
+<a href="blog.html"><h3>Where AI pays off for growing companies</h3><em>Read article</em></a>
+</div>
+</section>
+
+<div class="band"><h2>Let's start a conversation.</h2><a class="btn" href="contact.html">Talk to our team</a></div>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>MH Synthevia</h4><p>Software, cloud and security solutions for growing businesses.</p></div>
+<div><h4>Services</h4><ul><li><a href="services.html">Custom software</a></li><li><a href="services.html">Cloud engineering</a></li><li><a href="services.html">Cybersecurity</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Insights</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="contact.html">Get in touch</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+</div>
+<div class="copy">© 2026 MH Synthevia IT Solutions. All rights reserved.</div>
+</div></footer>
+
+<script>
+const D=[
+{h:"Build",p:"Custom software and e-commerce platforms designed around how your business really works.",l:["Web and mobile applications","Online stores and payments"]},
+{h:"Move",p:"Cloud migration and data platforms that cut costs and scale when demand grows.",l:["AWS, Azure and Google Cloud","Analytics and AI"]},
+{h:"Protect",p:"Security built in from day one, with testing and monitoring that find problems early.",l:["Threat monitoring","Penetration testing and encryption"]}];
+const pane=document.getElementById('pane'),tabs=[...document.querySelectorAll('.tabs button')];
+function show(i){const d=D[i];pane.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><ul>'+d.l.map(x=>'<li>'+x+'</li>').join('')+'</ul>';tabs.forEach((b,j)=>b.setAttribute('aria-selected',j===i))}
+tabs.forEach((b,i)=>b.addEventListener('click',()=>show(i)));show(0);
+const mb=document.getElementById('menu'),ml=document.getElementById('links');
+mb.addEventListener('click',()=>{const o=ml.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+ml.addEventListener('click',e=>{if(e.target.closest('a')&&ml.classList.contains('open')){ml.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menu'}});
+</script>
+</body>
+</html>
