@@ -1,44 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms - MH Synthevia</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
-        header { background: #2c3e50; color: #fff; padding: 1rem 0; text-align: center; }
-        nav { background: #34495e; padding: 1rem; }
-        nav a { color: #fff; margin: 0 1rem; text-decoration: none; }
-        main { padding: 2rem; max-width: 1200px; margin: 0 auto; }
-        footer { background: #2c3e50; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms & Conditions | MH Synthevia</title>
+<meta name="description" content="The terms and conditions for using the MH Synthevia website.">
+<link rel="canonical" href="https://www.mhsynthevia.com/terms.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--ink:#0b1f3a;--muted:#51627a;--line:#d8e0ec;--accent:#1f5fff;--accent-ink:#fff;--glow:#7fd6c2;--r:18px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}}
+:root[data-theme="dark"]{--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font:700 1.15rem "Bricolage Grotesque",sans-serif;display:flex;align-items:center;gap:10px}
+.mark{height:46px;min-width:46px;width:auto;max-width:130px;object-fit:contain;display:block;border-radius:8px}
+.links{display:flex;gap:26px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:500;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dd{position:relative}.sub{display:none;position:absolute;top:100%;left:-16px;min-width:260px;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}.dd:hover .sub,.dd:focus-within .sub{display:flex}.sub a{padding:9px 12px;border-radius:8px;color:var(--ink)}.sub a:hover{background:var(--bg);color:var(--ink)}.sub small{display:block;color:var(--muted);font-size:.85rem}.menu{display:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:500 .95rem "DM Sans",sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer}.mob{display:none}
+@media(max-width:760px){.menu{display:inline-block}nav>.btn{display:none}.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;padding:18px 22px 24px;gap:14px;max-height:calc(100vh - 68px);overflow-y:auto}.links.open{display:flex}.sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:6px 0 0 12px;min-width:0}.mob{display:inline-block;text-align:center}}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:34ch;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 30px 60px -30px rgba(15,50,120,.35)}
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:16px;padding:4px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--muted);font:500 .95rem "DM Sans",sans-serif;padding:11px 8px;border-radius:12px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.pane{padding:22px 16px 14px;min-height:210px}
+.pane h3{font-size:1.5rem;margin-bottom:10px}
+.pane p{margin:0 0 14px;color:var(--muted);font-size:1rem}
+.pane ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pane li{padding-left:22px;position:relative}
+.pane li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:50%;background:var(--glow)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:48px}}
+section{padding:72px 0}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:34px;max-width:20ch}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.services a{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0;transition:background .2s}
+.services a:hover{background:var(--bg)}
+.services h3{font-size:1.25rem;margin-bottom:6px}
+.services span{color:var(--muted);font-size:.97rem}
+.industries{display:flex;flex-wrap:wrap;gap:12px}
+.industries div{flex:1 1 300px;padding:22px 24px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 var(--r) var(--r) 0}
+.industries h3{font-size:1.15rem;margin-bottom:4px}
+.industries p{margin:0;color:var(--muted);font-size:.98rem}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.posts a{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:190px}
+.posts h3{font-size:1.3rem}
+.posts em{font-style:normal;color:var(--accent);font-weight:500}
+.band{background:var(--ink);color:var(--bg);border-radius:28px;padding:64px 32px;text-align:center}
+.band h2{margin:0 auto 26px;max-width:16ch}
+.band .btn{background:var(--glow);color:#06231d}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:48px 0 32px;color:var(--muted);font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;color:var(--ink);font:700 1rem "Bricolage Grotesque",sans-serif}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a:hover{color:var(--ink)}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.ph{padding:80px 0 24px}.ph h1{font-size:clamp(2.2rem,5.5vw,3.8rem);max-width:18ch}.ph p{color:var(--muted);font-size:1.2rem;max-width:44ch;margin:20px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.cards article{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--r);padding:30px}.cards h3{font-size:1.35rem;margin-bottom:12px}.cards p{margin:0;color:var(--muted);font-size:1rem}
+.rows{border-top:1px solid var(--line)}.row{display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line)}.row h3{font-size:1.4rem}.row p{margin:0;color:var(--muted);max-width:68ch}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:12px}}
+.links a.cur{color:var(--ink)}
+.art{max-width:68ch;margin:0 auto;padding:56px 0 48px}.art .meta{color:var(--muted);margin:0 0 34px}.art h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px}.art h2{font-size:1.4rem;margin:36px 0 10px;max-width:none}.art p{margin:0 0 16px}.art ul{margin:0 0 16px;padding-left:22px}.art li{margin-bottom:8px}.art a{color:var(--accent)}</style>
 </head>
 <body>
-    <header>
-        <h1>Terms & Conditions</h1>
-    </header>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="shop.html">Shop</a>
-        <a href="blog.html">Blog</a>
-        <a href="careers.html">Careers</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-    <main>
-        <h2>Terms & Conditions</h2>
-        <h3>1. Agreement to Terms</h3>
-        <p>By using MH Synthevia website, you agree to our terms and conditions.</p>
-        <h3>2. Use License</h3>
-        <p>Permission is granted to temporarily download one copy of the materials for personal, non-commercial transitory viewing only.</p>
-        <h3>3. Disclaimer</h3>
-        <p>The materials on MH Synthevia website are provided without warranties of any kind.</p>
-        <h3>4. Limitations</h3>
-        <p>In no case shall MH Synthevia or its suppliers be liable for any damages arising out of the use of materials.</p>
-    </main>
-    <footer>
-        <p>&copy; 2026 MH Synthevia. All rights reserved.</p>
-    </footer>
+<header><div class="wrap"><nav>
+<a class="brand" href="index.html"><img class="mark" src="logo.png" alt="" width="34" height="34" onerror="this.style.background='linear-gradient(135deg,#1f5fff,#7fd6c2)'">MH Synthevia</a>
+<div class="links" id="links">
+<div class="dd"><a href="services.html">Services</a><div class="sub"><a href="services.html">Custom software<small>Web and mobile apps</small></a><a href="services.html">Cloud engineering<small>AWS, Azure, Google Cloud</small></a><a href="services.html">Cybersecurity<small>Monitoring and testing</small></a><a href="services.html">Data and AI<small>Analytics and machine learning</small></a><a href="services.html">E-commerce<small>Stores, payments, stock</small></a><a href="services.html">IT consulting<small>Strategy and review</small></a></div></div>
+<a href="about.html">About</a><a href="blog.html">Insights</a><a href="careers.html">Careers</a><a class="btn mob" href="contact.html">Talk to our team</a></div>
+<a class="btn" href="contact.html">Talk to our team</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</nav></div></header>
+
+<main class="wrap"><article class="art">
+<h1>Terms &amp; Conditions</h1>
+<p class="meta">Last updated: December 4, 2026</p>
+<p>These terms apply to your use of the MH Synthevia website. By using the site, you agree to them. If you do not agree, please do not use the site.</p>
+
+<h2>1. Use of the website</h2>
+<p>You may view and download one copy of the materials on this site for personal, non-commercial use. You must not copy, modify, republish or sell the content, try to break or overload the site, or use it for anything unlawful.</p>
+
+<h2>2. Intellectual property</h2>
+<p>The text, design, logo and other content on this site belong to MH Synthevia or its licensors, unless stated otherwise. Third-party images and trademarks belong to their owners.</p>
+
+<h2>3. General information only</h2>
+<p>Articles and other content are for general information. They are not professional, legal or financial advice. Please speak with us or another qualified adviser before making decisions based on them.</p>
+
+<h2>4. No warranties</h2>
+<p>The materials on this website are provided "as is", without warranties of any kind. We do not guarantee that the site will always be available, error-free or up to date.</p>
+
+<h2>5. Limitation of liability</h2>
+<p>To the fullest extent permitted by law, MH Synthevia and its suppliers are not liable for any damages arising from the use of, or inability to use, this website or its materials.</p>
+
+<h2>6. Your messages</h2>
+<p>Information you send through the contact form or by email is handled as described in our <a href="privacy.html">Privacy Policy</a>. Sending us an enquiry does not create a contract or any obligation on either side. Any services are provided only under a separate written agreement.</p>
+
+<h2>7. Third-party links</h2>
+<p>This site may link to other websites. We do not control them and are not responsible for their content or practices.</p>
+
+<h2>8. Changes</h2>
+<p>We may update these terms and the website at any time. Continued use of the site after a change means you accept the updated terms.</p>
+
+<h2>9. Contact</h2>
+<p>Questions about these terms? Write to <a href="mailto:info@mhsynthevia.com">info@mhsynthevia.com</a>.</p>
+</article></main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>MH Synthevia</h4><p>Software, cloud and security solutions for growing businesses.</p></div>
+<div><h4>Services</h4><ul><li><a href="services.html">Custom software</a></li><li><a href="services.html">Cloud engineering</a></li><li><a href="services.html">Cybersecurity</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Insights</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="contact.html">Get in touch</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+</div>
+<div class="copy">© 2026 MH Synthevia IT Solutions. All rights reserved.</div>
+</div></footer>
+
+<script>
+const mb=document.getElementById('menu'),ml=document.getElementById('links');
+mb.addEventListener('click',()=>{const o=ml.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+ml.addEventListener('click',e=>{if(e.target.closest('a')&&ml.classList.contains('open')){ml.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menu'}});
+</script>
 </body>
 </html>
