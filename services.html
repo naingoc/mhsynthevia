@@ -1,198 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Primary Meta Tags -->
-    <title>Our Services | MH Synthevia - Enterprise IT Solutions</title>
-    <meta name="description" content="Discover MH Synthevia's comprehensive IT services including custom software development, cybersecurity, cloud engineering, and data analytics.">
-    
-    <style>
-        /* Global Styles (Matching your Index.html) */
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
-        body { background-color: #ffffff; color: #1a1a1a; line-height: 1.8; overflow-x: hidden; }
-
-        /* Navigation (Exact match to index.html) */
-        nav {
-            background: #ffffff;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 8%;
-            position: sticky;
-            top: 0;
-            z-index: 1001;
-            height: 80px;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
-        }
-        .logo-container { display: flex; align-items: center; text-decoration: none; z-index: 1002; }
-        .logo-img { height: 50px; width: auto; margin-right: 12px; }
-        .brand-name { font-size: 22px; font-weight: 800; color: #002d72; letter-spacing: -0.5px; }
-        .nav-links { display: flex; list-style: none; }
-        .nav-links li { margin-left: 30px; }
-        .nav-links a { text-decoration: none; color: #444; font-size: 14px; font-weight: 600; text-transform: uppercase; transition: 0.3s; }
-        .nav-links a:hover { color: #00b1eb; }
-
-        /* Hamburger Menu Icon */
-        .hamburger { display: none; cursor: pointer; z-index: 1002; padding: 10px; }
-        .hamburger span { display: block; width: 28px; height: 3px; background: #002d72; margin: 6px 0; transition: 0.4s ease; }
-
-        /* Mobile Menu Styles */
-        @media (max-width: 992px) {
-            .hamburger { display: block; }
-            .nav-links {
-                position: fixed; top: 0; right: -100%; height: 100vh; width: 100%;
-                background: #ffffff; flex-direction: column; justify-content: center;
-                align-items: center; transition: 0.5s cubic-bezier(0.77,0.2,0.05,1.0); z-index: 1000;
-            }
-            .nav-links.active { right: 0; }
-            .nav-links li { margin: 20px 0; }
-            .nav-links a { font-size: 24px; color: #002d72; font-weight: 700; }
-            .hamburger.toggle .line1 { transform: rotate(-45deg) translate(-6px, 7px); }
-            .hamburger.toggle .line2 { opacity: 0; }
-            .hamburger.toggle .line3 { transform: rotate(45deg) translate(-6px, -7px); }
-        }
-
-        /* Hero Section (Specific for Services) */
-        .hero-services {
-            height: 50vh;
-            background: linear-gradient(135deg, rgba(0,45,114,0.92) 0%, rgba(0,177,235,0.85) 100%), 
-                        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1500') no-repeat center center/cover;
-            display: flex; flex-direction: column; justify-content: center; align-items: center;
-            color: white; text-align: center; padding: 0 5%;
-        }
-        .hero-services h1 { font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 900; }
-
-        /* Section Layouts */
-        .section-padding { padding: 80px 10%; }
-        .bg-light { background: #f8faff; }
-        h2 { font-size: 2.5rem; color: #002d72; margin-bottom: 30px; text-align: center; position: relative; }
-        h2::after { content: ''; width: 60px; height: 4px; background: #00b1eb; display: block; margin: 15px auto 0; }
-
-        /* Grid Layout */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-top: 60px; }
-        .card {
-            background: white; padding: 45px; border-radius: 12px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.05); transition: 0.4s;
-            border-bottom: 5px solid #eee;
-        }
-        .card:hover { transform: translateY(-10px); border-bottom-color: #00b1eb; box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
-        .card h3 { color: #002d72; margin-bottom: 20px; font-size: 1.6rem; }
-        .card p { font-size: 1rem; color: #555; }
-
-        /* Detailed Long-Form Content Section */
-        .detailed-content { max-width: 900px; margin: 60px auto 0; font-size: 1.1rem; color: #444; }
-        .detailed-content p { margin-bottom: 30px; text-align: justify; }
-
-        /* Footer (Exact match to index.html) */
-        footer { background: #001a41; color: white; padding: 80px 10% 40px; text-align: center; }
-        .footer-brand { font-size: 24px; font-weight: 800; color: #00b1eb; margin-bottom: 15px; }
-        .footer-links { margin: 30px 0; }
-        .footer-links a { color: #fff; text-decoration: none; margin: 0 15px; font-size: 14px; opacity: 0.8; transition: 0.3s; }
-        .footer-links a:hover { opacity: 1; color: #00b1eb; }
-        .copyright { margin-top: 40px; font-size: 13px; opacity: 0.5; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Services | MH Synthevia - Enterprise IT Solutions</title>
+<meta name="description" content="Discover MH Synthevia's comprehensive IT services including custom software development, cybersecurity, cloud engineering, and data analytics.">
+<link rel="canonical" href="https://www.mhsynthevia.com/services.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--ink:#0b1f3a;--muted:#51627a;--line:#d8e0ec;--accent:#1f5fff;--accent-ink:#fff;--glow:#7fd6c2;--r:18px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}}
+:root[data-theme="dark"]{--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font:700 1.15rem "Bricolage Grotesque",sans-serif;display:flex;align-items:center;gap:10px}
+.mark{height:46px;min-width:46px;width:auto;max-width:130px;object-fit:contain;display:block;border-radius:8px}
+.links{display:flex;gap:26px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:500;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dd{position:relative}.sub{display:none;position:absolute;top:100%;left:-16px;min-width:260px;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}.dd:hover .sub,.dd:focus-within .sub{display:flex}.sub a{padding:9px 12px;border-radius:8px;color:var(--ink)}.sub a:hover{background:var(--bg);color:var(--ink)}.sub small{display:block;color:var(--muted);font-size:.85rem}.menu{display:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:500 .95rem "DM Sans",sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer}.mob{display:none}
+@media(max-width:760px){.menu{display:inline-block}nav>.btn{display:none}.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;padding:18px 22px 24px;gap:14px;max-height:calc(100vh - 68px);overflow-y:auto}.links.open{display:flex}.sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:6px 0 0 12px;min-width:0}.mob{display:inline-block;text-align:center}}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:34ch;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 30px 60px -30px rgba(15,50,120,.35)}
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:16px;padding:4px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--muted);font:500 .95rem "DM Sans",sans-serif;padding:11px 8px;border-radius:12px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.pane{padding:22px 16px 14px;min-height:210px}
+.pane h3{font-size:1.5rem;margin-bottom:10px}
+.pane p{margin:0 0 14px;color:var(--muted);font-size:1rem}
+.pane ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pane li{padding-left:22px;position:relative}
+.pane li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:50%;background:var(--glow)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:48px}}
+section{padding:72px 0}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:34px;max-width:20ch}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.services a{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0;transition:background .2s}
+.services a:hover{background:var(--bg)}
+.services h3{font-size:1.25rem;margin-bottom:6px}
+.services span{color:var(--muted);font-size:.97rem}
+.industries{display:flex;flex-wrap:wrap;gap:12px}
+.industries div{flex:1 1 300px;padding:22px 24px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 var(--r) var(--r) 0}
+.industries h3{font-size:1.15rem;margin-bottom:4px}
+.industries p{margin:0;color:var(--muted);font-size:.98rem}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.posts a{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:190px}
+.posts h3{font-size:1.3rem}
+.posts em{font-style:normal;color:var(--accent);font-weight:500}
+.band{background:var(--ink);color:var(--bg);border-radius:28px;padding:64px 32px;text-align:center}
+.band h2{margin:0 auto 26px;max-width:16ch}
+.band .btn{background:var(--glow);color:#06231d}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:48px 0 32px;color:var(--muted);font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;color:var(--ink);font:700 1rem "Bricolage Grotesque",sans-serif}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a:hover{color:var(--ink)}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.ph{padding:80px 0 24px}.ph h1{font-size:clamp(2.2rem,5.5vw,3.8rem);max-width:18ch}.ph p{color:var(--muted);font-size:1.2rem;max-width:44ch;margin:20px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.cards article{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--r);padding:30px}.cards h3{font-size:1.35rem;margin-bottom:12px}.cards p{margin:0;color:var(--muted);font-size:1rem}
+.rows{border-top:1px solid var(--line)}.row{display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line)}.row h3{font-size:1.4rem}.row p{margin:0;color:var(--muted);max-width:68ch}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:12px}}
+.links a.cur{color:var(--ink)}
+</style>
 </head>
 <body>
+<header><div class="wrap"><nav>
+<a class="brand" href="index.html"><img class="mark" src="logo.png" alt="" width="34" height="34" onerror="this.style.background='linear-gradient(135deg,#1f5fff,#7fd6c2)'">MH Synthevia</a>
+<div class="links" id="links">
+<div class="dd"><a href="services.html">Services</a><div class="sub"><a href="services.html">Custom software<small>Web and mobile apps</small></a><a href="services.html">Cloud engineering<small>AWS, Azure, Google Cloud</small></a><a href="services.html">Cybersecurity<small>Monitoring and testing</small></a><a href="services.html">Data and AI<small>Analytics and machine learning</small></a><a href="services.html">E-commerce<small>Stores, payments, stock</small></a><a href="services.html">IT consulting<small>Strategy and review</small></a></div></div>
+<a href="about.html">About</a><a href="blog.html">Insights</a><a href="careers.html">Careers</a><a class="btn mob" href="contact.html">Talk to our team</a></div>
+<a class="btn" href="contact.html">Talk to our team</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</nav></div></header>
 
-    <!-- Navigation Bar (Shared from Index) -->
-    <nav>
-        <a href="index.html" class="logo-container">
-            <img src="logo.png" alt="MH Synthevia Logo" class="logo-img">
-            <span class="brand-name">MH SYNTHEVIA</span>
-        </a>
-        <div class="hamburger" id="hamburger">
-            <span class="line1"></span><span class="line2"></span><span class="line3"></span>
-        </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="careers.html">Careers</a></li>
-            <li><a href="lookbook.html">Lookbook</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+<main class="wrap">
+<div class="ph">
+<h1>Enterprise solutions and digital innovation</h1>
+<p>Custom software, cybersecurity and cloud engineering, delivered with technical depth and a clear business plan.</p>
+</div>
 
-    <!-- Hero Section -->
-    <section class="hero-services">
-        <h1>Enterprise Solutions & Digital Innovation</h1>
-    </section>
+<section style="padding-top:40px">
+<h2>What we do</h2>
+<div class="cards">
+<article><h3>Custom software engineering</h3><p>We deliver bespoke software solutions that streamline operations. From robust enterprise resource planning (ERP) systems to high-performance consumer applications, we focus on scalability and clean code architecture.</p></article>
+<article><h3>Cybersecurity and resilience</h3><p>Protecting your digital assets is non-negotiable. Our team implements strict DMARC protocols, real-time threat detection, and end-to-end encryption to ensure your business remains immune to cyber threats.</p></article>
+<article><h3>Cloud-native infrastructure</h3><p>Transition to the cloud with confidence. We specialize in AWS, Azure, and Google Cloud management, focusing on cost-optimization, serverless architecture, and 99.9% uptime for your critical applications.</p></article>
+</div>
+</section>
 
-    <!-- Solutions Grid -->
-    <section class="section-padding">
-        <h2>What We Do</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Custom Software Engineering</h3>
-                <p>We deliver bespoke software solutions that streamline operations. From robust enterprise resource planning (ERP) systems to high-performance consumer applications, we focus on scalability and clean code architecture.</p>
-            </div>
-            <div class="card">
-                <h3>Cybersecurity & Resilience</h3>
-                <p>Protecting your digital assets is non-negotiable. Our team implements strict DMARC protocols, real-time threat detection, and end-to-end encryption to ensure your business remains immune to cyber threats.</p>
-            </div>
-            <div class="card">
-                <h3>Cloud-Native Infrastructure</h3>
-                <p>Transition to the cloud with confidence. We specialize in AWS, Azure, and Google Cloud management, focusing on cost-optimization, serverless architecture, and 99.9% uptime for your critical applications.</p>
-            </div>
-        </div>
-    </section>
+<section>
+<h2>Expertise in detail</h2>
+<div class="rows">
+<div class="row"><h3>Strategy and custom software</h3><p>At MH Synthevia, our services are built on the intersection of deep technical expertise and strategic business alignment. IT is not just a support function but the engine that drives growth. Our custom software development lifecycle is agile, allowing businesses to adapt to market shifts with precision, and every interface is built to be as functional as it is beautiful.</p></div>
+<div class="row"><h3>Digital infrastructure resilience</h3><p>We take a proactive approach to security, moving beyond simple firewalls. Our team monitors global threat intelligence to implement advanced defensive measures. For every domain we manage, we ensure that technical records such as SPF, MX, and DMARC are aligned to prevent spoofing and maintain a high-trust reputation with global email providers.</p></div>
+<div class="row"><h3>Cloud engineering</h3><p>We empower enterprises to shed the burden of legacy hardware. Our architects design hybrid and multi-cloud environments that give your team room to innovate, from containerized applications with Docker and Kubernetes to big-data pipelines for real-time analytics.</p></div>
+<div class="row"><h3>Data analytics and AI</h3><p>We help you turn raw information into a competitive advantage. We build machine learning models that predict consumer behavior, optimize supply chains, and automate repetitive tasks. Integrated into your existing workflows, they reduce operational overhead and increase efficiency.</p></div>
+<div class="row"><h3>Digital transformation consulting</h3><p>We don't just provide tools; we provide a roadmap. We work closely with your leadership team to translate your vision into technical reality, from integrating official LinkedIn profiles into your web presence to setting up secure admin dashboards with multi-factor authentication.</p></div>
+</div>
+</section>
 
-    <!-- Detailed Content (SEO Optimized 500+ Words Section) -->
-    <section class="section-padding bg-light">
-        <h2>Expertise In Detail</h2>
-        <div class="detailed-content">
-            <p>At <strong>MH Synthevia</strong>, our services are built on the intersection of deep technical expertise and strategic business alignment. We recognize that in the modern era, IT is not just a support function but the very engine that drives growth. Our custom software development lifecycle is designed to be agile, allowing businesses to adapt to market shifts with precision. By utilizing modern frameworks and the "Inter" design system, we ensure that every user interface is as functional as it is beautiful.</p>
-            
-            <p>One of our core pillars is <strong>Digital Infrastructure Resilience</strong>. We take a proactive approach to security, moving beyond simple firewalls. Our team monitors global threat intelligence to implement advanced defensive measures. For every domain we manage, we ensure that technical records—such as SPF, MX, and DMARC—are perfectly aligned to prevent spoofing and maintain a high-trust reputation with global email providers. This technical rigor is what sets us apart from standard IT providers.</p>
+<div class="band"><h2>Have a project in mind?</h2><a class="btn" href="contact.html">Talk to our team</a></div>
+</main>
 
-            <p>In the realm of <strong>Cloud Engineering</strong>, we empower enterprises to shed the burden of legacy hardware. Our architects design hybrid and multi-cloud environments that provide the flexibility your team needs to innovate. Whether it is deploying containerized applications with Docker and Kubernetes or managing big-data pipelines for real-time analytics, MH Synthevia provides the expertise to make complex technology accessible.</p>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>MH Synthevia</h4><p>Software, cloud and security solutions for growing businesses.</p></div>
+<div><h4>Services</h4><ul><li><a href="services.html">Custom software</a></li><li><a href="services.html">Cloud engineering</a></li><li><a href="services.html">Cybersecurity</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Insights</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="contact.html">Get in touch</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+</div>
+<div class="copy">© 2026 MH Synthevia IT Solutions. All rights reserved.</div>
+</div></footer>
 
-            <p>Furthermore, our <strong>Data Analytics & Artificial Intelligence</strong> solutions help you turn raw information into a competitive advantage. We build machine learning models that predict consumer behavior, optimize supply chains, and automate repetitive tasks. By integrating these intelligent systems into your existing workflows, we help you reduce operational overhead and increase overall efficiency.</p>
-
-            <p>Finally, MH Synthevia is dedicated to <strong>Digital Transformation Consultancy</strong>. We don't just provide tools; we provide a roadmap. We work closely with your leadership team to understand your vision and translate it into a technical reality. From integrating official LinkedIn profiles into your web presence to setting up secure admin dashboards with multi-factor authentication, we ensure that every touchpoint of your digital identity is professional and secure.</p>
-        </div>
-    </section>
-
-    <!-- Footer (Shared from Index) -->
-    <footer>
-        <div class="footer-brand">MH SYNTHEVIA</div>
-        <p style="opacity: 0.7; max-width: 500px; margin: 0 auto;">Innovating Today for a Smarter Tomorrow. Leading the way in Enterprise IT and Digital Transformation.</p>
-        <div class="footer-links">
-            <a href="about.html">About Us</a>
-            <a href="services.html">Solutions</a>
-            <a href="blog.html">Insights</a>
-            <a href="careers.html">Careers</a>
-            <a href="contact.html">Support</a>
-        </div>
-        <p class="copyright">
-            &copy; 2026 MH Synthevia IT Solutions. All rights reserved. | <a href="#" style="color:rgba(255,255,255,0.4);">Privacy Policy</a>
-        </p>
-    </footer>
-
-    <!-- JavaScript for Hamburger Menu (Exact match to index.html) -->
-    <script>
-        const hamburger = document.getElementById('hamburger');
-        const navLinks = document.getElementById('nav-links');
-
-        hamburger.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            hamburger.classList.toggle('toggle');
-            if(navLinks.classList.contains('active')) {
-                document.body.style.overflow = 'hidden';
-            } else {
-                document.body.style.overflow = 'initial';
-            }
-        });
-
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                hamburger.classList.remove('toggle');
-                document.body.style.overflow = 'initial';
-            });
-        });
-    </script>
+<script>
+const mb=document.getElementById('menu'),ml=document.getElementById('links');
+mb.addEventListener('click',()=>{const o=ml.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+ml.addEventListener('click',e=>{if(e.target.closest('a')&&ml.classList.contains('open')){ml.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menu'}});
+</script>
 </body>
 </html>
