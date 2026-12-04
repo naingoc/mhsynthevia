@@ -1,195 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>Contact Us | MH Synthevia - Get In Touch</title>
-    <meta name="description" content="Contact MH Synthevia for expert IT solutions. Reach out via email at info@mhsynthevia.com or follow us on LinkedIn.">
-    
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <style>
-        /* Global Styles */
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
-        body { background-color: #fcfcfc; color: #1a1a1a; line-height: 1.8; overflow-x: hidden; }
-
-        /* Navigation */
-        nav {
-            background: #ffffff;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 8%;
-            position: sticky;
-            top: 0;
-            z-index: 1001;
-            height: 80px;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
-        }
-        .logo-container { display: flex; align-items: center; text-decoration: none; z-index: 1002; }
-        .logo-img { height: 50px; width: auto; margin-right: 12px; }
-        .brand-name { font-size: 22px; font-weight: 800; color: #002d72; }
-
-        .nav-links { display: flex; list-style: none; }
-        .nav-links li { margin-left: 30px; }
-        .nav-links a { text-decoration: none; color: #444; font-size: 14px; font-weight: 600; text-transform: uppercase; transition: 0.3s; }
-        .nav-links a:hover { color: #00b1eb; }
-
-        /* Contact Layout */
-        .contact-container { padding: 80px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; }
-        
-        .contact-info h1 { font-size: 3rem; color: #002d72; margin-bottom: 20px; font-weight: 900; }
-        .contact-info p { font-size: 1.1rem; color: #555; margin-bottom: 40px; }
-
-        /* Clickable Info Boxes */
-        .info-box { display: flex; align-items: center; margin-bottom: 30px; text-decoration: none; color: inherit; transition: 0.3s; width: fit-content; }
-        .info-box:hover .icon-circle { background: #00b1eb; transform: scale(1.1); }
-        .info-box:hover .info-text h4 { color: #00b1eb; }
-
-        .icon-circle { 
-            width: 60px; height: 60px; background: #002d72; color: white; 
-            border-radius: 50%; display: flex; justify-content: center; 
-            align-items: center; font-size: 24px; margin-right: 20px; 
-            transition: 0.4s ease;
-        }
-        .info-text h4 { font-size: 1.2rem; color: #002d72; font-weight: 700; }
-        .info-text p { margin-bottom: 0; font-size: 1rem; color: #666; }
-
-        /* Contact Form */
-        .contact-form { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; font-weight: 600; margin-bottom: 8px; color: #002d72; }
-        .form-group input, .form-group textarea { 
-            width: 100%; padding: 12px; border: 1px solid #ddd; 
-            border-radius: 6px; outline: none; transition: 0.3s; font-size: 1rem;
-        }
-        .form-group input:focus, .form-group textarea:focus { border-color: #00b1eb; box-shadow: 0 0 8px rgba(0,177,235,0.2); }
-        
-        .submit-btn { 
-            width: 100%; padding: 15px; background: #002d72; color: white; 
-            border: none; border-radius: 6px; font-weight: 800; 
-            text-transform: uppercase; cursor: pointer; transition: 0.3s;
-        }
-        .submit-btn:hover { background: #00b1eb; }
-
-        /* Mobile Menu */
-        .hamburger { display: none; cursor: pointer; z-index: 1002; }
-        .hamburger span { display: block; width: 28px; height: 3px; background: #002d72; margin: 6px 0; transition: 0.4s; }
-
-        @media (max-width: 992px) {
-            .hamburger { display: block; }
-            .nav-links {
-                position: fixed; top: 0; right: -100%; height: 100vh; width: 100%;
-                background: #ffffff; flex-direction: column; justify-content: center; align-items: center;
-                transition: 0.5s ease; z-index: 1000;
-            }
-            .nav-links.active { right: 0; }
-            .nav-links li { margin: 20px 0; }
-            .hamburger.toggle .line1 { transform: rotate(-45deg) translate(-6px, 7px); }
-            .hamburger.toggle .line2 { opacity: 0; }
-            .hamburger.toggle .line3 { transform: rotate(45deg) translate(-6px, -7px); }
-        }
-
-        footer { background: #001a41; color: white; padding: 50px 10%; text-align: center; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Us | MH Synthevia</title>
+<meta name="description" content="Contact MH Synthevia about custom software, cloud and cybersecurity projects. We reply within 24 business hours.">
+<link rel="canonical" href="https://www.mhsynthevia.com/contact.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--ink:#0b1f3a;--muted:#51627a;--line:#d8e0ec;--accent:#1f5fff;--accent-ink:#fff;--glow:#7fd6c2;--r:18px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}}
+:root[data-theme="dark"]{--bg:#081426;--surface:#0f2038;--ink:#eaf1fb;--muted:#9db0c8;--line:#1e3354;--accent:#5b8cff;--accent-ink:#06142b;--glow:#3fb8a1}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font:700 1.15rem "Bricolage Grotesque",sans-serif;display:flex;align-items:center;gap:10px}
+.mark{height:46px;min-width:46px;width:auto;max-width:130px;object-fit:contain;display:block;border-radius:8px}
+.links{display:flex;gap:26px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:500;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dd{position:relative}.sub{display:none;position:absolute;top:100%;left:-16px;min-width:260px;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}.dd:hover .sub,.dd:focus-within .sub{display:flex}.sub a{padding:9px 12px;border-radius:8px;color:var(--ink)}.sub a:hover{background:var(--bg);color:var(--ink)}.sub small{display:block;color:var(--muted);font-size:.85rem}.menu{display:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:500 .95rem "DM Sans",sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer}.mob{display:none}
+@media(max-width:760px){.menu{display:inline-block}nav>.btn{display:none}.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;padding:18px 22px 24px;gap:14px;max-height:calc(100vh - 68px);overflow-y:auto}.links.open{display:flex}.sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:6px 0 0 12px;min-width:0}.mob{display:inline-block;text-align:center}}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:34ch;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 30px 60px -30px rgba(15,50,120,.35)}
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:16px;padding:4px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--muted);font:500 .95rem "DM Sans",sans-serif;padding:11px 8px;border-radius:12px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.pane{padding:22px 16px 14px;min-height:210px}
+.pane h3{font-size:1.5rem;margin-bottom:10px}
+.pane p{margin:0 0 14px;color:var(--muted);font-size:1rem}
+.pane ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pane li{padding-left:22px;position:relative}
+.pane li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:50%;background:var(--glow)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:48px}}
+section{padding:72px 0}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:34px;max-width:20ch}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.services a{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0;transition:background .2s}
+.services a:hover{background:var(--bg)}
+.services h3{font-size:1.25rem;margin-bottom:6px}
+.services span{color:var(--muted);font-size:.97rem}
+.industries{display:flex;flex-wrap:wrap;gap:12px}
+.industries div{flex:1 1 300px;padding:22px 24px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 var(--r) var(--r) 0}
+.industries h3{font-size:1.15rem;margin-bottom:4px}
+.industries p{margin:0;color:var(--muted);font-size:.98rem}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.posts a{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:190px}
+.posts h3{font-size:1.3rem}
+.posts em{font-style:normal;color:var(--accent);font-weight:500}
+.band{background:var(--ink);color:var(--bg);border-radius:28px;padding:64px 32px;text-align:center}
+.band h2{margin:0 auto 26px;max-width:16ch}
+.band .btn{background:var(--glow);color:#06231d}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:48px 0 32px;color:var(--muted);font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;color:var(--ink);font:700 1rem "Bricolage Grotesque",sans-serif}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a:hover{color:var(--ink)}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.ph{padding:80px 0 24px}.ph h1{font-size:clamp(2.2rem,5.5vw,3.8rem);max-width:18ch}.ph p{color:var(--muted);font-size:1.2rem;max-width:44ch;margin:20px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.cards article{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--r);padding:30px}.cards h3{font-size:1.35rem;margin-bottom:12px}.cards p{margin:0;color:var(--muted);font-size:1rem}
+.rows{border-top:1px solid var(--line)}.row{display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line)}.row h3{font-size:1.4rem}.row p{margin:0;color:var(--muted);max-width:68ch}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:12px}}
+.links a.cur{color:var(--ink)}
+.job{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:24px 28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px}
+.job h3{font-size:1.3rem;margin-bottom:10px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{font-size:.9rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:64px 0 24px;align-items:start}
+.cg h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}.cg>div>p{color:var(--muted);font-size:1.15rem;max-width:40ch;margin:18px 0 30px}
+.ci{display:block;padding:18px 0;border-top:1px solid var(--line)}.ci:last-child{border-bottom:1px solid var(--line)}.ci h4{margin:0 0 2px;font:700 1.05rem "Bricolage Grotesque",sans-serif}.ci span{color:var(--muted)}a.ci:hover span{color:var(--accent)}
+.form{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 30px 60px -30px rgba(15,50,120,.3)}
+.form label{display:block;font-weight:500;margin:0 0 6px}.form input,.form textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:18px}
+.form input:focus,.form textarea:focus{outline:3px solid var(--accent);outline-offset:1px}.form button{border:0;cursor:pointer;font:500 1.05rem "DM Sans",sans-serif;width:100%}
+#note{margin:14px 0 0;color:var(--muted);font-size:.95rem}
+@media(max-width:860px){.cg{grid-template-columns:1fr;gap:32px;padding-top:40px}}
+</style>
 </head>
 <body>
+<header><div class="wrap"><nav>
+<a class="brand" href="index.html"><img class="mark" src="logo.png" alt="" width="34" height="34" onerror="this.style.background='linear-gradient(135deg,#1f5fff,#7fd6c2)'">MH Synthevia</a>
+<div class="links" id="links">
+<div class="dd"><a href="services.html">Services</a><div class="sub"><a href="services.html">Custom software<small>Web and mobile apps</small></a><a href="services.html">Cloud engineering<small>AWS, Azure, Google Cloud</small></a><a href="services.html">Cybersecurity<small>Monitoring and testing</small></a><a href="services.html">Data and AI<small>Analytics and machine learning</small></a><a href="services.html">E-commerce<small>Stores, payments, stock</small></a><a href="services.html">IT consulting<small>Strategy and review</small></a></div></div>
+<a href="about.html">About</a><a href="blog.html">Insights</a><a href="careers.html">Careers</a><a class="btn mob" href="contact.html">Talk to our team</a></div>
+<a class="btn" href="contact.html">Talk to our team</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</nav></div></header>
 
-    <nav>
-        <a href="index.html" class="logo-container">
-            <img src="logo.png" alt="MH Synthevia Logo" class="logo-img">
-            <span class="brand-name">MH SYNTHEVIA</span>
-        </a>
-        <div class="hamburger" id="hamburger">
-            <span class="line1"></span>
-            <span class="line2"></span>
-            <span class="line3"></span>
-        </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="shop.html">Shop</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="contact.html" style="color: #00b1eb;">Contact</a></li>
-        </ul>
-    </nav>
+<main class="wrap">
+<div class="cg">
+<div>
+<h1>Let's connect</h1>
+<p>Ready to transform your business with cutting-edge IT solutions? Our team is here to help you navigate the digital landscape.</p>
+<a class="ci" href="mailto:info@mhsynthevia.com"><h4>Email us</h4><span>info@mhsynthevia.com</span></a>
+<a class="ci" href="https://www.linkedin.com/company/mhsynthevia/" target="_blank" rel="noopener"><h4>LinkedIn</h4><span>Follow MH Synthevia</span></a>
+<div class="ci"><h4>Response time</h4><span>Within 24 business hours</span></div>
+</div>
+<div class="form">
+<form id="cf">
+<label for="n">Your name</label><input id="n" type="text" placeholder="John Doe" autocomplete="name" required>
+<label for="e">Email address</label><input id="e" type="email" placeholder="name@company.com" autocomplete="email" required>
+<label for="m">Message</label><textarea id="m" rows="6" placeholder="How can MH Synthevia help your business?" required></textarea>
+<button class="btn" type="submit">Send message</button>
+<p id="note" hidden>Your email app should open with the message ready to send. If it doesn't, write to info@mhsynthevia.com.</p>
+</form>
+</div>
+</div>
+</main>
 
-    <main class="contact-container">
-        <div class="contact-info">
-            <h1>Let's Connect</h1>
-            <p>Ready to transform your business with cutting-edge IT solutions? Our team is here to help you navigate the digital landscape.</p>
-            
-            <!-- Updated Email -->
-            <a href="mailto:info@mhsynthevia.com" class="info-box">
-                <div class="icon-circle">
-                    <i class="fas fa-envelope"></i>
-                </div>
-                <div class="info-text">
-                    <h4>Email Us</h4>
-                    <p>info@mhsynthevia.com</p>
-                </div>
-            </a>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>MH Synthevia</h4><p>Software, cloud and security solutions for growing businesses.</p></div>
+<div><h4>Services</h4><ul><li><a href="services.html">Custom software</a></li><li><a href="services.html">Cloud engineering</a></li><li><a href="services.html">Cybersecurity</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Insights</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="contact.html">Get in touch</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+</div>
+<div class="copy">© 2026 MH Synthevia IT Solutions. All rights reserved.</div>
+</div></footer>
 
-            <!-- Updated LinkedIn -->
-            <a href="https://www.linkedin.com/company/mhsynthevia/" target="_blank" class="info-box">
-                <div class="icon-circle">
-                    <i class="fab fa-linkedin-in"></i>
-                </div>
-                <div class="info-text">
-                    <h4>LinkedIn</h4>
-                    <p>Follow MH Synthevia</p>
-                </div>
-            </a>
-
-            <div class="info-box">
-                <div class="icon-circle">
-                    <i class="fas fa-clock"></i>
-                </div>
-                <div class="info-text">
-                    <h4>Response Time</h4>
-                    <p>Within 24 Business Hours</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="contact-form">
-            <form action="#">
-                <div class="form-group">
-                    <label>Your Name</label>
-                    <input type="text" placeholder="John Doe" required>
-                </div>
-                <div class="form-group">
-                    <label>Email Address</label>
-                    <input type="email" placeholder="name@company.com" required>
-                </div>
-                <div class="form-group">
-                    <label>Message</label>
-                    <textarea rows="6" placeholder="How can MH Synthevia help your business?" required></textarea>
-                </div>
-                <button type="submit" class="submit-btn">Send Message</button>
-            </form>
-        </div>
-    </main>
-
-    <footer>
-        <p><strong>MH SYNTHEVIA IT SOLUTIONS</strong></p>
-        <p style="opacity: 0.6; margin-top: 10px;">Innovating the future of enterprise technology.</p>
-        <p style="margin-top: 20px;">&copy; 2026 MH Synthevia. All rights reserved.</p>
-    </footer>
-
-    <script>
-        const hamburger = document.getElementById('hamburger');
-        const navLinks = document.getElementById('nav-links');
-
-        hamburger.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            hamburger.classList.toggle('toggle');
-            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : 'initial';
-        });
-    </script>
-
+<script>
+const mb=document.getElementById('menu'),ml=document.getElementById('links');
+mb.addEventListener('click',()=>{const o=ml.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+ml.addEventListener('click',e=>{if(e.target.closest('a')&&ml.classList.contains('open')){ml.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menu'}});
+document.getElementById('cf').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=document.getElementById('n').value.trim(),m=document.getElementById('m').value.trim(),t=document.getElementById('e').value.trim();
+ const body='Name: '+n+'\nEmail: '+t+'\n\n'+m;
+ location.href='mailto:info@mhsynthevia.com?subject='+encodeURIComponent('Website enquiry from '+n)+'&body='+encodeURIComponent(body);
+ document.getElementById('note').hidden=false;
+});
+</script>
 </body>
 </html>
