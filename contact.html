@@ -117,6 +117,7 @@ footer a:hover{color:var(--ink)}
 <label for="n">Your name</label><input id="n" name="name" type="text" placeholder="John Doe" autocomplete="name" required>
 <label for="e">Email address</label><input id="e" name="email" type="email" placeholder="name@company.com" autocomplete="email" required>
 <label for="m">Message</label><textarea id="m" name="message" rows="6" placeholder="How can MH Synthevia help your business?" required></textarea>
+<div class="h-captcha" data-captcha="true" style="margin-bottom:18px"></div>
 <button class="btn" id="send" type="submit">Send message</button>
 <p id="note" role="status" aria-live="polite" hidden></p>
 </form>
@@ -141,15 +142,19 @@ ml.addEventListener('click',e=>{if(e.target.closest('a')&&ml.classList.contains(
 const f=document.getElementById('cf'),note=document.getElementById('note'),btn=document.getElementById('send');
 f.addEventListener('submit',async e=>{
  e.preventDefault();
+ const fd=new FormData(f);
+ if(!fd.get('h-captcha-response')){note.textContent='Please complete the verification above, then press Send again.';note.hidden=false;return}
  btn.disabled=true;btn.textContent='Sending...';note.hidden=true;
  try{
-  const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+  const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:fd});
   const j=await r.json();
   if(r.ok&&j.success){f.reset();note.textContent='Thank you. Your message has been sent and we will reply within 24 business hours.'}
   else{throw new Error(j.message||'failed')}
  }catch(err){note.textContent='Sorry, the message could not be sent. Please email us at info@mhsynthevia.com.'}
+ try{if(window.hcaptcha)hcaptcha.reset()}catch(x){}
  note.hidden=false;btn.disabled=false;btn.textContent='Send message';
 });
 </script>
+<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
